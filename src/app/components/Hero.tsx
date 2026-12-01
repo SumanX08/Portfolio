@@ -131,7 +131,7 @@ const Hero = () => {
             })}
 
             <a
-              href="https://drive.google.com/file/d/1ImG1CZgjt3fwoZNRet9PYfQR9AZtGZsP/view?usp=drive_link"
+              href="https://drive.google.com/file/d/1xyP1JOFikbEc9rf6Q14URU1t18YEu973/view?usp=drive_link"
               target="_blank"
               rel="noopener noreferrer"
               className="col-span-2 flex items-center justify-center gap-2 border border-[var(--foreground)] px-3 py-3 font-mono text-xs transition hover:bg-[var(--foreground)] hover:text-[var(--background)]"
